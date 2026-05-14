@@ -1,0 +1,25 @@
+BÁO CÁO NGẮN: CHỌN REST HAY SOAP
+
+1) Tóm tắt bài toán
+- Công ty tài chính có 2 hệ thống:
+  + Legacy (core banking): cần an toàn rất cao, dữ liệu phải nhất quán.
+  + Microservices mới: cần nhanh, dễ mở rộng, phục vụ web/mobile.
+
+2) So sánh ngắn gọn
+- SOAP:
+  + Ưu điểm: bảo mật mạnh (WS-Security), hợp với hệ thống doanh nghiệp cũ, chặt chẽ.
+  + Nhược điểm: nặng hơn, phức tạp hơn, phát triển chậm hơn.
+
+- REST:
+  + Ưu điểm: nhẹ, nhanh, dễ phát triển, dễ mở rộng, hợp web/mobile.
+  + Nhược điểm: cần thiết kế bảo mật kỹ (TLS, OAuth2, JWT...).
+
+3) Đề xuất
+- Legacy core banking: nên dùng SOAP.
+  Lý do: ưu tiên an toàn giao dịch, tính toàn vẹn dữ liệu, tuân thủ.
+
+- Microservices mới: nên dùng REST.
+  Lý do: ưu tiên tốc độ, hiệu năng, phát triển tính năng nhanh.
+
+4) Kết luận
+- Chọn SOAP cho Legacy và REST cho Microservices là phù hợp nhất trong giai đoạn chuyển đổi số.
